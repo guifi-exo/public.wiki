@@ -10,11 +10,15 @@ xarxa
 
 - nmap [CLI] - comprova estat dels ports a l'objectiu
 
+Wifi
+
+- Linsid [GUI] - [comprova interferències del wifi](https://a.fsdn.com/con/app/proj/linssid/screenshots/channels.jpg/1)
+
 # Monitors
 
-- cacti [WebGUI]
+- cacti [WebGUI] - gràfiques sobre SNMP
 
-- nagios [WebGUI]
+- nagios [WebGUI] - alertes
 
 # Configuradors
 
@@ -22,7 +26,9 @@ xarxa
 
 # Misc - Scripts
 
-## Llorenç, canvi de canal de la xarxa
+## Canvi de canal massiu a una xarxa qMp
+
+Autor: Llorenç
 
 ```bash
 #!/bin/sh

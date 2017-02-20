@@ -1,7 +1,4 @@
----
-format: Markdown
-title: HTTPS
-...
+HTTPS
 
 # Level 0: Automatic
 

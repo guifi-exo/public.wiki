@@ -1,1 +1,0 @@
-car = costa més de 100€
